@@ -1,5 +1,8 @@
 ## Hi there 👋
-
+B.Tech CSE Student | Exploring AI & Cybersecurity
+- 🔭 I’m currently working on some python projects 
+- 🌱 I’m currently learning AI & Cybersecurity
+- 📫 reach me on my gmail
 <!--
 **imanishxe/imanishxe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
